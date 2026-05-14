@@ -4,12 +4,10 @@ A Model Context Protocol (MCP) server for interacting with Reddit - fetch posts,
 
 [![npm version](https://img.shields.io/npm/v/reddit-mcp-server.svg)](https://www.npmjs.com/package/reddit-mcp-server)
 [![npm downloads](https://img.shields.io/npm/dm/reddit-mcp-server.svg)](https://www.npmjs.com/package/reddit-mcp-server)
-[![GitHub stars](https://img.shields.io/github/stars/jordanburke/reddit-mcp-server.svg?style=flat&logo=github)](https://github.com/jordanburke/reddit-mcp-server/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/usmancynosure/Redit-MCP-server-.svg?style=flat&logo=github)](https://github.com/usmancynosure/Redit-MCP-server-/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-<a href="https://glama.ai/mcp/servers/@jordanburke/reddit-mcp-server">
-  <img width="380" height="200" src="https://glama.ai/mcp/servers/@jordanburke/reddit-mcp-server/badge" alt="reddit-mcp-server MCP server" />
-</a>
+> Fork of [jordanburke/reddit-mcp-server](https://github.com/jordanburke/reddit-mcp-server). The `reddit-mcp-server` npm package and `ghcr.io` Docker image referenced below are published by the upstream maintainer; this fork can be installed from source (see [Development](#development)).
 
 ## Features at a Glance
 
@@ -35,7 +33,7 @@ A Model Context Protocol (MCP) server for interacting with Reddit - fetch posts,
 
 Download and open the extension file - Claude Desktop will install it automatically:
 
-**[Download reddit-mcp-server.mcpb](https://github.com/jordanburke/reddit-mcp-server/releases/latest/download/reddit-mcp-server.mcpb)**
+**[Download reddit-mcp-server.mcpb](https://github.com/usmancynosure/Redit-MCP-server-/releases/latest/download/reddit-mcp-server.mcpb)** (or build it locally with `pnpm build:mcpb`)
 
 ### Option 2: NPX (No install required)
 
@@ -291,7 +289,7 @@ curl -H "Authorization: Bearer $OAUTH_TOKEN" \
 
 ```bash
 # Pull and run
-docker pull ghcr.io/jordanburke/reddit-mcp-server:latest
+docker pull ghcr.io/usmancynosure/redit-mcp-server:latest
 
 docker run -d \
   --name reddit-mcp \
@@ -299,7 +297,7 @@ docker run -d \
   -e REDDIT_CLIENT_ID=your_client_id \
   -e REDDIT_CLIENT_SECRET=your_client_secret \
   -e REDDIT_SAFE_MODE=standard \
-  ghcr.io/jordanburke/reddit-mcp-server:latest
+  ghcr.io/usmancynosure/redit-mcp-server:latest
 ```
 
 ### Docker Compose
@@ -307,7 +305,7 @@ docker run -d \
 ```yaml
 services:
   reddit-mcp:
-    image: ghcr.io/jordanburke/reddit-mcp-server:latest
+    image: ghcr.io/usmancynosure/redit-mcp-server:latest
     ports:
       - "3000:3000"
     environment:
@@ -341,5 +339,6 @@ This server is designed with [Reddit's Responsible Builder Policy](https://suppo
 
 ## Credits
 
-- Fork of [reddit-mcp-server](https://github.com/alexandros-lekkas/reddit-mcp-server) by Alexandros Lekkas
+- Fork of [jordanburke/reddit-mcp-server](https://github.com/jordanburke/reddit-mcp-server) by Jordan Burke
+- Which is a fork of [reddit-mcp-server](https://github.com/alexandros-lekkas/reddit-mcp-server) by Alexandros Lekkas
 - Inspired by [Python Reddit MCP Server](https://github.com/Arindam200/reddit-mcp) by Arindam200
